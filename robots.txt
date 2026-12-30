@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://orivelle.onrender.com/sitemap.xml
